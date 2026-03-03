@@ -76,23 +76,23 @@ Your journey will take you through the wildness of the American Midwest and acro
 ```
 
 1. In the **main** module, one of the first lines of code is `const drovers = hireDrovers(cattleToDrive)`. Explain what the value of the `drovers` variable is when that line of code runs.
-   > Your answer here
+   > the value of drovers is within the hireDrovers function in module "./drovers.js" on line 3, in which it fills the otherwise empty drovers array with drover data from the "./database.js" module and returns the value of the drovers array.
 2. At the bottom of the main module, you will see the following code - `for (const drover of drovers)`. Explain what the values of both the `drover` and the `drovers` variables are.
-   > Your answer here
+   > The value of 'drover' simply seperates specifically the first name and last name of a specific drover from the drovers array (which holds all data about each of the drovers), and logs it in the console, and then moves on to the next drover.
 3. In the **journey** module, there is a `journeyMaker()` function. In that function, there is a variable named `areas` which will have the value of an object. Use your debugger to show what the value of each key is on that object. Use [Loom](https://www.loom.com) to record your session.
-   > Your public Loom URL here
+   > [Your public Loom URL here](https://www.loom.com/share/07b9291c2a4d46dfba52949ab38d197d)
 4. Also in the **journey** module, there is the following code:
    ```js
    for (let forestNumber = 0; forestNumber < areas.forests; forestNumber++) {
-      journey.push("forest")
+     journey.push("forest");
    }
    ```
    Explain this code with your best vocabulary.
-   > Your answer here
+   > with a starting value of 0, if the number of forests is less than the value of forest areas (chosen by a randomizer), it increases the value of the number of forests
 5. Explain the value of the `database` variable in the **database** module. Be as comprehensive as possible.
-   > Your answer here
+   > it is variable that holds and defines 2 arrays, those being 'cattleTypes' and 'drovers'
 6. In the **drovers** module, there is a `hireDrovers()` function. You will notice the following code on that line - `(herdSize)`. What is that defining, and where does it get its value?
-   > Your answer here
+   > herdSize is defining how many drovers are needed for the amount of cattle there will be
 
 ## When You Are Done
 
